@@ -1,0 +1,1 @@
+I still do not have a very specific topic for my concept. Therefore I'm going to brainstorm a lot about possible ideas
