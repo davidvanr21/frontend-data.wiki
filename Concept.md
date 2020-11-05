@@ -48,3 +48,5 @@ Many sites refer towards the [Nationaal Dataportaal Wegverkeer](http://opendata.
 Usefull resources:
 - An amazing visualisation of live-data is [wegbeeld](https://wegbeeld.nl). It's very easy to see where it is busy or not on the road.
 - Busy roads in [Noord-Brabant](https://www.omroepbrabant.nl/nieuws/3273161/snelwegen-veel-drukker-dan-tijdens-eerste-coronagolf-hoe-komt-dat). They also get their data from NDW.
+
+I'm going to look for interesting variables in the given RDW-dataset to find some relations between them. Maybe I will come up with a concept faster
