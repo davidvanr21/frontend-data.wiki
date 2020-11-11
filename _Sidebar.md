@@ -1,20 +1,20 @@
 # Concept
-[Debrief]()
+[Debrief](https://github.com/davidvanr21/frontend-data/wiki/Debrief)
 
-[Research and concept]()
+[Research and concept](https://github.com/davidvanr21/frontend-data/wiki/Concept)
 
-[Pitch Volkskrant]()
+[Pitch Volkskrant](https://github.com/davidvanr21/frontend-data/wiki/Pitch-Volkskrant)
 
 
 # Data Visualisation
-[Used data]()
+[Used data](https://github.com/davidvanr21/frontend-data/wiki/Used-Data)
 
-[Data transform]()
+[Data transform](https://github.com/davidvanr21/frontend-data/wiki/Data-transform)
 
-[Data visualisation code]()
+[Data visualisation code](https://github.com/davidvanr21/frontend-data/wiki/Data-Visualisation-Code)
 
 
 # Process
-[Logbook]()
+[Logbook](https://github.com/davidvanr21/frontend-data/wiki/Logbook)
 
-[Code Learning]()
+[Code Learning](https://github.com/davidvanr21/frontend-data/wiki/Code-Learning)
