@@ -1,17 +1,20 @@
 # Concept
-
 [Debrief]()
+
 [Research and concept]()
+
 [Pitch Volkskrant]()
 
-# Data Visualisation
 
+# Data Visualisation
 [Used data]()
+
 [Data transform]()
+
 [Data visualisation code]()
 
+
 # Process
+[Logbook]()
 
-## Logbook
-
-## Code Learning
+[Code Learning]()
