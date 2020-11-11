@@ -16,3 +16,5 @@ Logbook
 
 # Monday 2 november
 - 
+
+Watch my logbook of Functional Programming [here](https://github.com/davidvanr21/functional-programming/wiki/Logbook).
