@@ -1,18 +1,14 @@
 # Concept
 
-## Debrief
-
-## Research and concept
-
-## Pitch Volkskrant
+[Debrief]()
+[Research and concept]()
+[Pitch Volkskrant]()
 
 # Data Visualisation
 
-## Used data
-
-## Data transform
-
-## Data visualisation code
+[Used data]()
+[Data transform]()
+[Data visualisation code]()
 
 # Process
 
