@@ -1,7 +1,7 @@
 # Concept
 [Debrief](https://github.com/davidvanr21/frontend-data/wiki/Debrief)
 
-[Research and concept](https://github.com/davidvanr21/frontend-data/wiki/Concept)
+[Research and concept](https://github.com/davidvanr21/frontend-data/wiki/Research-and-concept)
 
 [Pitch Volkskrant](https://github.com/davidvanr21/frontend-data/wiki/Pitch-Volkskrant)
 
