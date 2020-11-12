@@ -3,13 +3,13 @@ Logbook
 # Week 4
 
 ## Friday 13 November
-It's Friday the 13th, a very good day for some feedback.
+- 
 
 ## Thursday 12 November
-Peer-review
+- 
 
 ## Wednesday 11 November
-Today I w
+- 
 
 ## Tuesday 10 November
 -
